@@ -1,28 +1,28 @@
 {
- "stand": "2026-11-20",
+ "stand": "2026-12-06",
  "regions": {
   "eq_us": {
    "cape_month": "2026-10",
-   "dy_month": "2026-10",
+   "dy_month": "2026-11",
    "cape_source": "siblis",
    "dy_source": "msci",
-   "cape": 35.1,
-   "dy": 0.0113,
+   "cape": 36.3,
+   "dy": 0.0116,
    "coverage": 1.0,
    "top": null
   },
   "eq_eu": {
    "cape_month": "2026-10",
-   "dy_month": "2026-10",
+   "dy_month": "2026-11",
    "cape_source": "siblis",
    "dy_source": "msci",
-   "cape": 21.47,
-   "dy": 0.0286,
-   "coverage": 0.8973,
+   "cape": 21.448,
+   "dy": 0.0291,
+   "coverage": 0.8952,
    "top": [
     [
      "Großbritannien",
-     0.231
+     0.234
     ],
     [
      "Schweiz",
@@ -32,25 +32,25 @@
   },
   "eq_em": {
    "cape_month": "2026-10",
-   "dy_month": "2026-10",
+   "dy_month": "2026-11",
    "cape_source": "siblis",
    "dy_source": "msci",
-   "cape": 23.785,
-   "dy": 0.0219,
-   "coverage": 0.9206,
+   "cape": 24.071,
+   "dy": 0.023,
+   "coverage": 0.9214999999999999,
    "top": [
     [
      "Taiwan",
-     0.27
+     0.275
     ],
     [
      "China",
-     0.208
+     0.195
     ]
    ]
   }
  },
- "bund": 0.0344,
+ "bund": 0.0331,
  "estr": 0.0244,
  "credit_ytm": 0.0418
 }
